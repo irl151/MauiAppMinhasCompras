@@ -9,6 +9,8 @@ namespace MauiAppMinhasCompras.Models
         public string Descricao { get; set; }
         public double Quantidade { get; set; }
         public double Preco { get; set; }
-        public double Total { get => Quantidade * Preco; }
+
+        // Propriedade que calcula o total automaticamente para o seu Grid e para a Soma
+        public double Total => Quantidade * Preco;
     }
 }
