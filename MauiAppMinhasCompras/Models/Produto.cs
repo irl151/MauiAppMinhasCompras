@@ -1,6 +1,6 @@
 ﻿using SQLite;
 
-namespace MauiAppMinhasCompras.Moldels
+namespace MauiAppMinhasCompras.Models
 {
     public class Produto
     {
